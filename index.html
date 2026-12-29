@@ -18,30 +18,93 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="sky">
+<i class="cloud a" aria-hidden="true"></i><i class="cloud b" aria-hidden="true"></i><i class="cloud c" aria-hidden="true"></i>
 <header class="top"><div class="wrap"><a class="brand" href="./"><img src="assets/icon.png" alt="" width="40" height="40">Blockabun</a>
-<nav><a href="#modes">Ways to play</a><a href="#parents">For parents</a><a href="#questions">Questions</a><a class="keep" href="privacy.html">Privacy</a></nav></div></header>
-<main>
-<div class="wrap hero"><div><h1>Fit blocks.<br>Clear lines.<br>Take your time.</h1>
-<p>Blockabun is a cute block puzzle with squishy pieces and a little bread bun named Bobbin. It has no timer and works offline.</p><div class="stores"><span class="store"><small>Coming soon to</small>Google Play</span><span class="store"><small>Coming soon to the</small>App Store</span></div></div>
-<div class="phones"><div class="phone"><img src="assets/screen-home.webp" width="585" height="1266" alt="Blockabun home screen with Bobbin in a garden and four ways to play"></div><div class="phone"><img src="assets/screen-game.webp" width="585" height="1266" alt="A Classic game on the 8x8 board, with three pieces waiting in the tray"></div></div></div>
-<div class="blocks" aria-hidden="true"><i style="--c:#4fc29a"></i><i style="--c:#a384ea"></i><i style="--c:#ff7d72"></i><i style="--c:#f8cb45"></i><i style="--c:#55aeee"></i><i style="--c:#f07fb5"></i><i style="--c:#ffa04d"></i><i style="--c:#4fc29a"></i><i style="--c:#a384ea"></i><i style="--c:#ff7d72"></i><i style="--c:#f8cb45"></i><i style="--c:#55aeee"></i><i style="--c:#f07fb5"></i><i style="--c:#ffa04d"></i><i style="--c:#4fc29a"></i><i style="--c:#a384ea"></i><i style="--c:#ff7d72"></i><i style="--c:#f8cb45"></i><i style="--c:#55aeee"></i><i style="--c:#f07fb5"></i><i style="--c:#ffa04d"></i><i style="--c:#4fc29a"></i><i style="--c:#a384ea"></i><i style="--c:#ff7d72"></i><i style="--c:#f8cb45"></i><i style="--c:#55aeee"></i><i style="--c:#f07fb5"></i><i style="--c:#ffa04d"></i><i style="--c:#4fc29a"></i><i style="--c:#a384ea"></i><i style="--c:#ff7d72"></i><i style="--c:#f8cb45"></i><i style="--c:#55aeee"></i><i style="--c:#f07fb5"></i><i style="--c:#ffa04d"></i><i style="--c:#4fc29a"></i><i style="--c:#a384ea"></i><i style="--c:#ff7d72"></i><i style="--c:#f8cb45"></i><i style="--c:#55aeee"></i><i style="--c:#f07fb5"></i><i style="--c:#ffa04d"></i></div>
+<nav aria-label="Main"><a href="#modes">Ways to play</a><a href="#worlds">Worlds</a><a href="#questions">Questions</a><a class="keep" href="#parents">For parents</a></nav></div></header>
+<main id="main">
+<div class="wrap hero">
+<div class="intro"><h1>Fit blocks.<br>Clear lines.<br>Take your time.</h1>
+<p>Blockabun is a cute block puzzle with squishy pieces and a little bread bun named Bobbin. It has no timer and works offline.</p>
+<p class="soon">Coming soon to Google Play and the App Store</p></div>
+<div class="play" id="play" hidden>
+<div class="perch"><p class="say" role="status">Go on, try it. Drag the yellow piece into the gap.</p><img class="bobbin" src="assets/art/bobbin-idle.webp" width="360" height="450" alt="Bobbin, a square bread bun with a sprout on top"></div>
+<div class="board" tabindex="0" role="application" aria-label="Puzzle board, 8 by 8. Choose a piece below, then move it with the arrow keys and press Enter to place it."></div>
+<div class="tray" role="group" aria-label="Your pieces"></div>
+<div class="under"><span>Score <b class="score">0</b></span><button type="button" class="again">New board</button></div>
 </div>
-<div class="wrap">
-<section id="modes"><h2>Four ways to play</h2><p class="lead">Drag a piece onto the board, or tap to place it. Fill a row or column and it clears.</p>
-<div class="modes"><div class="mode" style="--c:#c9463d"><h3>Classic</h3><p>Endless play on an 8x8 board. Just you and your best score.</p></div><div class="mode" style="--c:#2a72b5"><h3>Daily</h3><p>A fresh puzzle each day. Past days never expire.</p></div><div class="mode" style="--c:#2a7f58"><h3>Adventure</h3><p>60 levels across 6 worlds, with no lives or energy to wait for.</p></div><div class="mode" style="--c:#7650c4"><h3>Zen</h3><p>Unlimited undo and no game over. Play as long as you like.</p></div></div></section>
-<section><h2>Gentle, fair and full of small rewards</h2>
-<div class="row" style="--c:#e3f3fd"><div class="copy"><h3>Every hand fits when it is dealt</h3><p>There is always at least one order that places all three pieces. The dealer never looks at ads, purchases or your best score.</p><ul><li>Chain clears together for combos</li><li>Undo a move, or ask for a hint</li></ul></div><div class="phone"><img src="assets/screen-clear.webp" width="585" height="1266" alt="A full row clearing for bonus points while Bobbin cheers" loading=lazy></div></div>
-<div class="row" style="--c:#fdf0d9"><div class="copy"><h3>Travel through six little worlds</h3><p>Adventure levels ask you to reach a score, clear marked blocks or collect items. A gentler version is there if a level feels hard.</p></div><div class="phone"><img src="assets/screen-adventure.webp" width="585" height="1266" alt="The Adventure path winding through Cookie Hill" loading=lazy></div></div>
-<div class="row" style="--c:#e4f5e6"><div class="copy"><h3>Collect 48 stickers</h3><p>Each sticker has a clear goal, with no random packs. Missions have no deadline, and missing a day costs you nothing.</p></div><div class="phone"><img src="assets/screen-stickers.webp" width="585" height="1266" alt="The sticker album, showing the First Steps page" loading=lazy></div></div>
-</section></div>
-<div class="parents" id="parents"><div class="wrap"><h2>For parents</h2><div class="facts">
+<noscript><div class="phone"><img src="assets/screen-game.webp" width="585" height="1266" alt="A Classic game on the 8x8 board, with three pieces waiting in the tray"></div></noscript>
+</div>
+<svg class="hills" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path fill="#b9e6b0" d="M0 70C240 0 480 10 760 66s460 40 680-20v104H0z"/><path fill="#9adb92" d="M0 112c260-60 470-34 740-6s470 22 700-32v76H0z"/></svg>
+</div>
+<section class="meadow" id="modes"><div class="wrap"><h2>Four ways to play</h2>
+<ul class="modes">
+<li class="classic"><img src="assets/art/mode-classic.webp" width="200" height="200" alt=""><h3>Classic</h3><p>Endless play on an 8x8 board. Just you and your best score.</p></li>
+<li class="daily"><img src="assets/art/mode-daily.webp" width="200" height="200" alt=""><h3>Daily</h3><p>A fresh puzzle each day. Past days never expire.</p></li>
+<li class="adventure"><img src="assets/art/mode-adventure.webp" width="200" height="200" alt=""><h3>Adventure</h3><p>60 levels across 6 worlds, with no lives or energy to wait for.</p></li>
+<li class="zen"><img src="assets/art/mode-zen.webp" width="200" height="200" alt=""><h3>Zen</h3><p>Unlimited undo and no game over. Play as long as you like.</p></li>
+</ul></div></section>
+<section class="fair"><div class="wrap split">
+<div class="phone"><img src="assets/screen-clear.webp" width="585" height="1266" alt="A full row clearing for bonus points while Bobbin cheers" loading="lazy"></div>
+<div><h2>Every hand fits when it is dealt</h2><p class="lead">There is always at least one order that places all three pieces. The dealer never looks at ads, purchases or your best score.</p>
+<ul class="ticks"><li>Chain clears together for combos</li><li>Undo a move, or ask for a hint</li><li>Stop any time. The game saves after every move</li></ul></div>
+</div></section>
+<section class="worlds" id="worlds"><div class="wrap"><h2>Travel through six little worlds</h2><p class="lead">Adventure levels ask you to reach a score, clear marked blocks or collect items. A gentler version is there if a level feels hard.</p></div>
+<ol class="strips" tabindex="0" aria-label="The six Adventure worlds">
+<li><img src="assets/art/world-1.webp" width="540" height="960" alt="" loading="lazy"><b>Clover Meadow</b></li>
+<li><img src="assets/art/world-2.webp" width="540" height="960" alt="" loading="lazy"><b>Berry Brook</b></li>
+<li><img src="assets/art/world-3.webp" width="540" height="960" alt="" loading="lazy"><b>Cookie Hill</b></li>
+<li><img src="assets/art/world-4.webp" width="540" height="960" alt="" loading="lazy"><b>Cloud Loft</b></li>
+<li><img src="assets/art/world-5.webp" width="540" height="960" alt="" loading="lazy"><b>Lantern Grove</b></li>
+<li><img src="assets/art/world-6.webp" width="540" height="960" alt="" loading="lazy"><b>Starlight Cottage</b></li>
+</ol></section>
+<section class="garden"><div class="wrap split">
+<div><h2>Grow Bobbin's garden</h2><p class="lead">Playing earns carrots, and carrots bring flowers, a bird house and a very busy bee. They are never spent.</p><p>Missions have no deadline, and missing a day costs you nothing.</p></div>
+<div class="island"><img src="assets/art/garden.webp" width="1200" height="720" alt="A floating garden with a rainbow, flowers, carrots and mushrooms" loading="lazy"><img class="gardener" src="assets/art/bobbin-gardener.webp" width="360" height="450" alt="" loading="lazy"></div>
+</div></section>
+<section class="album"><div class="wrap"><h2>Collect 48 stickers</h2><p class="lead">Each one has a clear goal, with no random packs.</p>
+<div class="wall" role="img" aria-label="Some of the stickers: a kite, a strawberry, a cookie, a rocket, a train and more">
+<img src="assets/art/sticker-1.webp" width="220" height="220" alt="" loading="lazy" style="--r:-5deg">
+<img src="assets/art/sticker-17.webp" width="220" height="220" alt="" loading="lazy" style="--r:6deg">
+<img src="assets/art/sticker-10.webp" width="220" height="220" alt="" loading="lazy" style="--r:5deg">
+<img src="assets/art/sticker-35.webp" width="220" height="220" alt="" loading="lazy" style="--r:4deg">
+<img src="assets/art/sticker-23.webp" width="220" height="220" alt="" loading="lazy" style="--r:-4deg">
+<img src="assets/art/sticker-13.webp" width="220" height="220" alt="" loading="lazy" style="--r:-6deg">
+<img src="assets/art/sticker-37.webp" width="220" height="220" alt="" loading="lazy" style="--r:-2deg">
+<img src="assets/art/sticker-20.webp" width="220" height="220" alt="" loading="lazy" style="--r:3deg">
+<img src="assets/art/sticker-9.webp" width="220" height="220" alt="" loading="lazy" style="--r:4deg">
+<img src="assets/art/sticker-34.webp" width="220" height="220" alt="" loading="lazy" style="--r:-4deg">
+<img src="assets/art/sticker-18.webp" width="220" height="220" alt="" loading="lazy" style="--r:-6deg">
+<img src="assets/art/sticker-41.webp" width="220" height="220" alt="" loading="lazy" style="--r:-2deg">
+<img src="assets/art/sticker-12.webp" width="220" height="220" alt="" loading="lazy" style="--r:3deg">
+<img src="assets/art/sticker-28.webp" width="220" height="220" alt="" loading="lazy" style="--r:-5deg">
+<img src="assets/art/sticker-45.webp" width="220" height="220" alt="" loading="lazy" style="--r:6deg">
+<img src="assets/art/sticker-22.webp" width="220" height="220" alt="" loading="lazy" style="--r:5deg">
+<img src="assets/art/sticker-11.webp" width="220" height="220" alt="" loading="lazy" style="--r:-2deg">
+<img src="assets/art/sticker-36.webp" width="220" height="220" alt="" loading="lazy" style="--r:3deg">
+<img src="assets/art/sticker-19.webp" width="220" height="220" alt="" loading="lazy" style="--r:-5deg">
+<img src="assets/art/sticker-44.webp" width="220" height="220" alt="" loading="lazy" style="--r:6deg">
+<img src="assets/art/sticker-33.webp" width="220" height="220" alt="" loading="lazy" style="--r:5deg">
+<img src="assets/art/sticker-43.webp" width="220" height="220" alt="" loading="lazy" style="--r:4deg">
+<img src="assets/art/sticker-27.webp" width="220" height="220" alt="" loading="lazy" style="--r:-4deg">
+<img src="assets/art/sticker-46.webp" width="220" height="220" alt="" loading="lazy" style="--r:-6deg">
+</div></div></section>
+<section class="faq" id="questions"><div class="wrap ask"><div><h2>Questions</h2><img src="assets/art/bobbin-thinking.webp" width="360" height="450" alt="" loading="lazy"></div>
+<div><details><summary>Does Blockabun work offline?</summary><p>Yes. Every mode works without a connection, and the game saves after every move.</p></details>
+<details><summary>Are there ads?</summary><p>The free version shows ads between some games. An ad never interrupts a round, and there are no banners on the board. Every ad request asks for G-rated, non-personalised ads.</p></details>
+<details><summary>Can I remove the ads?</summary><p>Yes. Remove Ads is a one-time purchase. Blockabun Plus, an optional subscription, also turns them off while it is active, and opens every theme and block style.</p></details>
+<details><summary>Do I have to pay to finish it?</summary><p>No. The whole game can be played free. There are no loot boxes and no premium currency.</p></details>
+<details><summary>Is it comfortable for colour-blind players?</summary><p>Each block colour has its own symbol. There are also settings for large text, dark mode, reduced motion and left-handed play.</p></details>
+<p class="mail">Something else? Write to <a href="mailto:3devsco@gmail.com">3devsco@gmail.com</a>.</p></div></div></section>
+<section class="night" id="parents"><div class="wrap"><div class="split"><div><h2>For parents</h2><a class="button" href="privacy.html">Read the privacy policy</a></div>
+<img class="sleepy" src="assets/art/bobbin-sleepy.webp" width="360" height="450" alt="Bobbin asleep" loading="lazy"></div>
+<div class="facts">
 <div><h3>No accounts, no chat</h3><p>The game never asks for a name or email address. Progress stays on the device.</p></div>
 <div><h3>Child-level ad settings for everyone</h3><p>Ads come from Google AdMob. We request G-rated, non-personalised ads and do not use the advertising ID.</p></div>
-<div><h3>A grown-ups check</h3><p>A question for adults comes before purchases and external links.</p></div></div>
-<a href="privacy.html">Read the privacy policy</a></div></div>
-<div class="wrap"><section id="questions"><h2>Questions</h2><details><summary>Does Blockabun work offline?</summary><p>Yes. Every mode works without a connection, and the game saves after every move.</p></details><details><summary>Are there ads?</summary><p>The free version shows ads between some games. An ad never interrupts a round, and there are no banners on the board. Every ad request asks for G-rated, non-personalised ads.</p></details><details><summary>Can I remove the ads?</summary><p>Yes. Remove Ads is a one-time purchase. Blockabun Plus, an optional subscription, also turns them off while it is active, and opens every theme and block style.</p></details><details><summary>Do I have to pay to finish it?</summary><p>No. The whole game can be played free. There are no loot boxes and no premium currency.</p></details><details><summary>Is it comfortable for colour-blind players?</summary><p>Each block colour has its own symbol. There are also settings for large text, dark mode, reduced motion and left-handed play.</p></details></section></div>
+<div><h3>A grown-ups check</h3><p>A question for adults comes before purchases and external links.</p></div></div></div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 3devsco</span><span><a href="terms.html">Terms of use</a> &nbsp; <a href="privacy.html">Privacy policy</a></span></div></footer>
+<footer class="dark"><div class="wrap"><span>© 2026 3devsco</span><span class="links"><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a></span></div></footer>
+<script src="site.js" defer></script>
 </body>
 </html>
