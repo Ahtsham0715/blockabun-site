@@ -21,17 +21,17 @@
 <header class="top"><div class="wrap"><a class="brand" href="./"><img src="assets/icon.png" alt="" width="40" height="40">Blockabun</a></div></header>
 <main class="wrap policy">
 <h1>Blockabun Privacy Policy</h1>
-<p>Effective date: 26 December 2026</p>
+<p>Effective date: 29 December 2026</p>
 <p>Who we are: 3devsco, the developer of Blockabun. Email: <a href="mailto:3devsco@gmail.com">3devsco@gmail.com</a></p>
 <p>This policy covers the Blockabun mobile game on iPhone, iPad and Android. "We" and "us" mean 3devsco.</p>
 <h2>1. Summary for parents and other grown-ups</h2>
 <ul>
 <li><strong>No accounts and no chat.</strong> Blockabun never asks for a name, email address, photo or contacts.</li>
-<li><strong>Progress stays on the device.</strong> We have no game server and cannot see how anyone plays.</li>
+<li><strong>Progress stays on the device.</strong> We cannot see how anyone plays.</li>
 <li><strong>The free version shows ads from Google AdMob.</strong> To deliver them, Google receives technical information such as an IP address and device identifiers.</li>
 <li><strong>Every player gets the child setting for ads.</strong> We ask for G-rated, non-personalised ads for everyone, whatever their age. We do not allow interest-based advertising.</li>
 <li><strong>The advertising ID is not used.</strong></li>
-<li><strong>Purchases are handled by Apple or Google.</strong> We never receive card details.</li>
+<li><strong>Purchases are handled by Apple or Google.</strong> On Android, our server checks with Google that a purchase is real. We never receive card details.</li>
 <li><strong>A parental gate</strong> comes before purchases and external links.</li>
 <li><strong>You are in control.</strong> The game works offline, and Remove Ads or an active Blockabun Plus subscription turns off ads.</li>
 </ul>
@@ -79,7 +79,9 @@
 <p><strong>How to stop it.</strong> Buy Remove Ads, or subscribe to Blockabun Plus. The app then stops requesting ads, and the advertising software does not start the next time you open the game. If the subscription ends, ads can return. You can also play with the device offline. After installing the app again, restore the purchase to apply it. You can also delete the app.</p>
 <p><strong>Report an ad.</strong> If you see an unsuitable ad, use "Report an ad" in the "For grown-ups" area. After the parental gate, it opens an email draft with a few questions about the ad. You decide whether to send it.</p>
 <h2>5. Purchases</h2>
-<p>Purchases are made through the Apple App Store or Google Play, under their own terms and privacy policies. They handle payment and refunds. The store tells the app on your device which items you own and whether a subscription is active. The app asks the store again when you open or return to it. This check stays between your device and the store: we receive nothing from it.</p>
+<p>Purchases are made through the Apple App Store or Google Play, under their own terms and privacy policies. They handle payment and refunds. The store tells the app on your device which items you own and whether a subscription is active. The app asks the store again when you open or return to it. On iPhone and iPad, this check stays between your device and the store: we receive nothing from it.</p>
+<p><strong>Purchase check on Android.</strong> Before the app unlocks a purchase that is new to the device, it asks our server whether the purchase is real. This also happens when a purchase is restored, for example after installing the app again. The app sends only the name of the product and the purchase token, a code that Google Play creates for that purchase. Our server passes them to Google Play, tells the app whether the purchase is valid, and does not save them. Google Play's answer to our server can include order details, such as an order number, dates, country and subscription status. We use them only for this check and do not save them.</p>
+<p>Supabase runs this server for us. As with any internet service, it receives the device's IP address, and it keeps technical logs for a short time (section 12). We use these logs only to keep the check working and secure. We do not use the check for advertising or to follow what anyone does in the game.</p>
 <p>We may see sales reports and limited order information in our store account, such as the product, date, country, an order number and, for subscriptions, whether they renewed or were cancelled. We use it for accounting, support and refunds. We do not receive your card number.</p>
 <h2>6. Store reports and messages to us</h2>
 <p><strong>Store reports.</strong> Apple and Google may show us download statistics, performance figures and crash reports for our app, depending on your device settings. We use them to fix problems and understand overall performance. We do not use them to identify players.</p>
@@ -90,16 +92,17 @@
 <p>The answer does not change the ads: everyone gets the child setting. The app does not ask Apple or Google for an age range.</p>
 <h2>8. Children's privacy in the United States (COPPA)</h2>
 <p>Blockabun is a puzzle game for a general, mixed-age audience, and children may play it. We therefore apply child-level advertising protection to everyone.</p>
-<p><strong>What is collected from children.</strong> We do not ask children for personal information. Through Google AdMob, the app allows the collection of the technical information in section 4, including persistent identifiers such as an IP address. The game has no feature that lets a child make personal information public. It does not record audio.</p>
+<p><strong>What is collected from children.</strong> We do not ask children for personal information. Through Google AdMob, the app allows the collection of the technical information in section 4, including persistent identifiers such as an IP address. On Android, the purchase check in section 5 also receives a purchase token and an IP address. The game has no feature that lets a child make personal information public. It does not record audio.</p>
 <p><strong>Internal operations.</strong> Persistent identifiers are collected without parental consent only to support the internal operations of the game. Those operations are:</p>
 <ul>
 <li>showing contextual, non-personalised ads;</li>
 <li>limiting how often an ad repeats;</li>
 <li>measuring ad delivery and keeping the service working;</li>
+<li>checking that a purchase is real and unlocking it;</li>
 <li>protecting against fraud and security problems.</li>
 </ul>
 <p><strong>How we limit that use.</strong> These identifiers are not used or disclosed to contact a specific person, for behavioural advertising, to build a profile of a person, or for any other purpose. To ensure this, we set child treatment and non-personalised ads on every request, leave out the advertising ID, use no other ad network and send no player details.</p>
-<p><strong>Who receives it.</strong> Google, as our advertising provider, for the purposes above. We do not disclose children's personal information to anyone else, except where the law requires it.</p>
+<p><strong>Who receives it.</strong> Google, as our advertising provider and to confirm Android purchases, and Supabase, which runs our purchase check, for the purposes above. We do not disclose children's personal information to anyone else, except where the law requires it.</p>
 <p><strong>Parents' rights.</strong> A parent or guardian may:</p>
 <ul>
 <li>ask what personal information we hold about their child;</li>
@@ -113,6 +116,7 @@
 <p><strong>Why we may use personal data</strong></p>
 <div class="tbl" tabindex="0"><table><thead><tr><th scope="col">Activity</th><th scope="col">Legal basis</th></tr></thead><tbody>
 <tr><td>Showing non-personalised ads, limiting repeats, measuring delivery</td><td>Legitimate interests: funding a game that is free to play in a way that limits effects on children</td></tr>
+<tr><td>Checking that an Android purchase is real</td><td>Providing what was bought (contract), and legitimate interests: preventing fraud</td></tr>
 <tr><td>Preventing fraud and keeping the service secure</td><td>Legitimate interests: protecting players and the service</td></tr>
 <tr><td>Answering messages</td><td>Legitimate interests: helping people who contact us</td></tr>
 <tr><td>Order records</td><td>Legal obligations for tax and accounting; otherwise legitimate interests in handling purchases and refunds</td></tr>
@@ -120,11 +124,11 @@
 <p><strong>No consent form.</strong> We do not show a consent form, because we treat every player as under the age of consent and request only non-personalised ads. Google's consent software checks the rules that apply where you are. If it says that permission is needed, the game does not request ads.</p>
 <p><strong>Your rights.</strong> Depending on the law, you can ask for access to your personal data, correction, deletion, restriction or a copy in a portable form. <strong>You can object at any time to processing based on legitimate interests.</strong> Where we rely on consent, you can withdraw it. We make no automated decisions with legal or similarly significant effects. A parent can act for a child, and children have these rights too.</p>
 <p>Write to <a href="mailto:3devsco@gmail.com">3devsco@gmail.com</a>. We normally reply within one month. Because we have no accounts and keep no copy of ad data, we may be unable to match a device to you. You can also complain to your local data protection authority. In the UK, this is the <a href="https://ico.org.uk/">Information Commissioner's Office</a>.</p>
-<p><strong>International transfers.</strong> Google may process data in countries outside your own, including the United States. Google describes the safeguards it uses, such as adequacy decisions and standard contractual clauses, in its <a href="https://policies.google.com/privacy/frameworks">data transfer information</a>. If you email us, your message may be processed where we and our email provider are located.</p>
+<p><strong>International transfers.</strong> Google may process data in countries outside your own, including the United States. Google describes the safeguards it uses, such as adequacy decisions and standard contractual clauses, in its <a href="https://policies.google.com/privacy/frameworks">data transfer information</a>. Supabase handles the purchase check for us and may process this data in countries outside your own, under its data processing agreement. If you email us, your message may be processed where we and our email provider are located.</p>
 <p><strong>Children.</strong> We use high-privacy defaults for everyone. There is no profiling, no precise location, and no prompt that encourages anyone to share more data.</p>
 <h2>10. California and other US states</h2>
 <p>This section applies where a state privacy law covers us. Some laws apply only to larger businesses.</p>
-<p><strong>Categories.</strong> In the past 12 months, the app allowed Google to collect these categories for the purposes in section 4: identifiers (IP address and device or app identifiers), internet or app activity (app and ad interactions, diagnostics), and approximate location. We may also receive contact details in emails and limited order information. The sources are your device, you and the stores.</p>
+<p><strong>Categories.</strong> In the past 12 months, the app allowed Google to collect these categories for the purposes in section 4: identifiers (IP address and device or app identifiers), internet or app activity (app and ad interactions, diagnostics), and approximate location. For the Android purchase check, we and our service provider Supabase also handled identifiers (IP address and purchase token) and purchase information. We may also receive contact details in emails and limited order information. The sources are your device, you and the stores.</p>
 <p><strong>No sale for money and no targeted advertising.</strong> We do not sell personal information for money. We do not share it for cross-context behavioural advertising or use it for targeted advertising, including for anyone under 16. We do not use sensitive personal information to infer characteristics about anyone.</p>
 <p><strong>Your rights.</strong> Depending on your state, you may ask to know, access, correct, delete or receive a copy of your personal information, and opt out of sale, targeted advertising or certain profiling. We will not treat you differently for using these rights. Write to <a href="mailto:3devsco@gmail.com">3devsco@gmail.com</a>. An authorised agent or a parent may act for you. If we refuse a request, you may appeal by replying to our decision with the word "Appeal".</p>
 <p><strong>Do Not Track.</strong> The app does not respond to browser Do Not Track signals. It already requests non-personalised ads for everyone.</p>
@@ -137,6 +141,8 @@
 <tr><td>Year of birth entered on Android</td><td>To work out a broad age group</td><td>Immediately. Only the group stays on the device, until it is changed or the app data is deleted</td></tr>
 <tr><td>Emails to us</td><td>To answer and fix problems</td><td>Within 90 days after the matter is resolved. Promptly after our reply if we know the writer is a child</td></tr>
 <tr><td>Order information we export for accounting</td><td>Tax and accounting duties</td><td>After the period required by law</td></tr>
+<tr><td>Purchase token and Google Play's answer (Android)</td><td>To check a purchase</td><td>Not saved. Discarded as soon as the check is answered</td></tr>
+<tr><td>Technical logs of the purchase check, including IP address</td><td>To keep the check working and secure</td><td>Deleted automatically by Supabase after about one day</td></tr>
 <tr><td>Information collected by Google AdMob</td><td>The purposes in section 4</td><td>Google sets the periods and describes them in its <a href="https://policies.google.com/technologies/ads">advertising information</a> and <a href="https://policies.google.com/technologies/retention">retention policy</a>. We keep no copy</td></tr>
 </tbody></table></div>
 <p>If a legal claim or duty requires us to keep a message longer, we keep only what is needed and delete it afterwards.</p>
